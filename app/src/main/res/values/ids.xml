@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="alreadyReadRec" type="id" />
+    <item name="favRec" type="id" />
+    <item name="detailsImg" type="id" />
+    <item name="detailsTitle" type="id" />
+    <item name="detailsAuthor" type="id" />
+    <item name="detailsPages" type="id" />
+    <item name="detailsDescription" type="id" />
+    <item name="btnFavDetails" type="id" />
+    <item name="btnBackDetails" type="id" />
+</resources>
